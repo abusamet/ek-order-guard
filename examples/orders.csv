@@ -1,0 +1,5 @@
+order_id,ordered_at,channel,customer_name,phone,product,variant,quantity,total_taka,address,status
+A101,2026-12-20 10:05,messenger,Ruma Akter,01712345678,Cotton Kurta,Black M,1,1250,"House 4, Road 2, Mirpur 10, Dhaka",confirmed
+A102,2026-12-20 11:40,whatsapp,Ruma A.,+8801712345678,cotton kurta,Black M,1,1250,"Mirpur 10, Dhaka",pending
+B201,2026-12-20 09:00,messenger,Tanvir Hasan,01898765432,Running Shoes,UK 42,1,2400,"Uttara Sector 7, Dhaka",shipped
+B202,2026-12-20 18:30,phone,Tanvir Hasan,01898765432,Running Shoes,UK 42,1,2400,"Uttara Sector 7, Dhaka",pending
