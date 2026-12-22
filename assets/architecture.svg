@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300">
+<rect width="1280" height="300" fill="#0a1628"/>
+<g font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#ffffff" text-anchor="middle">
+<rect x="30" y="100" width="200" height="100" rx="14" fill="#12294d" stroke="#c9a227"/>
+<text x="130" y="142">Orders CSV</text><text x="130" y="172" font-size="15" fill="#b8c6dd">all channels</text>
+<rect x="290" y="100" width="200" height="100" rx="14" fill="#12294d" stroke="#c9a227"/>
+<text x="390" y="142">Normalize</text><text x="390" y="172" font-size="15" fill="#b8c6dd">phone / product / time</text>
+<rect x="550" y="100" width="200" height="100" rx="14" fill="#12294d" stroke="#c9a227"/>
+<text x="650" y="142">Score + cluster</text><text x="650" y="172" font-size="15" fill="#b8c6dd">explainable 0-100</text>
+<rect x="810" y="100" width="200" height="100" rx="14" fill="#12294d" stroke="#c9a227"/>
+<text x="910" y="142">Classify</text><text x="910" y="172" font-size="15" fill="#b8c6dd">dup / variant / shipped</text>
+<rect x="1050" y="100" width="200" height="100" rx="14" fill="#c9a227"/>
+<text x="1150" y="142" fill="#0a1628" font-weight="700">Verdict</text>
+<text x="1150" y="172" font-size="15" fill="#0a1628">taka at risk + drafts</text>
+</g>
+<g stroke="#c9a227" stroke-width="3"><path d="M232 150 H286"/><path d="M492 150 H546"/>
+<path d="M752 150 H806"/><path d="M1012 150 H1046"/></g>
+<text x="640" y="52" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">How Ek Order Guard works</text>
+<text x="640" y="258" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#7e93b5" text-anchor="middle">Offline and deterministic — a human confirms every verdict with the buyer</text>
+</svg>
