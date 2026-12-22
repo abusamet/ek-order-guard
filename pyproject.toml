@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ek-order-guard"
+version = "0.1.0"
+description = "Find cross-channel duplicate COD orders before you pack the same parcel twice"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+keywords = ["bangladesh","f-commerce","cod","duplicate-orders","ecommerce"]
+
+[project.scripts]
+ek-order-guard = "ek_order_guard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
