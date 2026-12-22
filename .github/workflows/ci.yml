@@ -1,0 +1,25 @@
+name: CI
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    strategy:
+      matrix:
+        python-version: ["3.9", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Compile
+        run: python -m compileall -q src tests
+      - name: Install test runner
+        run: pip install pytest
+      - name: Run tests
+        run: python -m pytest -q
+      - name: Smoke test CLI
+        run: PYTHONPATH=src python -m ek_order_guard demo --return-cost-taka 120
